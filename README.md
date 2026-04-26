@@ -2,12 +2,31 @@
 
 ## 🚀 Launch
 
-```bash
-cd cybermon6
-docker compose down -v      # clean database reset
-docker compose up --build   # first build ~4 min
-```
-Open **http://localhost:3000** → **S'inscrire** → create account → log in
+How to Run and Test CYBERMON with GitHub Codespaces,
+Judges can run and test this project directly from GitHub using GitHub Codespaces. No local setup is required except a GitHub account.
+
+Start by opening the repository:
+
+https://github.com/medlibanais/Project
+
+On the repository page, click the green Code button, then open the Codespaces tab, then click Create codespace on main. Wait until the Codespace finishes loading. This may take a minute.
+
+When the Codespace opens, use the terminal at the bottom of the page. Make sure the terminal is inside the root project folder. The correct folder should contain:
+
+backend/
+frontend/
+docker-compose.yml
+README.md
+
+Start the project by running:
+
+docker compose down -v
+docker compose up --build
+
+Go to Ports, right click on Port 3000, Port Visibility, Public.
+Same for Port 8000.
+
+Copy the url of Port 3000. It can be used on any other machine to access the website.
 
 ---
 

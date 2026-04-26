@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const BASE = 'http://localhost:8000'
+const BASE = 'https://sturdy-space-robot-97j46g9ppjpx37prw-8000.app.github.dev'
 const api  = axios.create({ baseURL: `${BASE}/api` })
 
 api.interceptors.request.use(cfg => {
